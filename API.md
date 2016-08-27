@@ -1,5 +1,5 @@
 **добавление пользователя**
-(POST)   account?user_id=<текущий пользователь>
+`(POST)   account?user_id=<текущий пользователь>`
  
 exempli gratia: 
 `{`
@@ -9,7 +9,7 @@ exempli gratia:
 ----------------------------------------
  
 **поиск пользователя**
-(GET)    search?user_id=<текущий пользователь>&count=<количество>
+`(GET)    search?user_id=<текущий пользователь>&count=<количество>`
  
 exempli gratia: 
 `{`
@@ -19,7 +19,7 @@ exempli gratia:
 ----------------------------------------
  
 **нажатие кнопки**
-(POST)   submit?user_id=<текущий пользователь>&relationship_type=<int>
+`(POST)   submit?user_id=<текущий пользователь>&relationship_type=<int>`
  
                             type: 1 - love
                                   2 - hate
@@ -32,7 +32,7 @@ exempli gratia:
 -----------------------------------------
  
 **получить симпатии**
-(GET)     sympathy?user_id=<текущий пользователь>&is_viewed=<boolean>
+`(GET)     sympathy?user_id=<текущий пользователь>&is_viewed=<boolean>`
  
 exempli gratia: 
 `{`
@@ -41,7 +41,7 @@ exempli gratia:
    
 -----------------------------------------
 **изменение статуса**
-(PUT)     sympathy?user_id=<текущий пользователь>&is_viewed=<boolean>
+`(PUT)     sympathy?user_id=<текущий пользователь>&is_viewed=<boolean>`
  
 exempli gratia: 
 `{`
