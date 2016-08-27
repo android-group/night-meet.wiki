@@ -33,9 +33,6 @@ exempli gratia:
  
 **получить симпатии**
 (GET)     sympathy?user_id=<текущий пользователь>&is_viewed=<boolean>
-type:
-1 - is_show
-2 - is_now_show
  
 exempli gratia: 
 `{`
