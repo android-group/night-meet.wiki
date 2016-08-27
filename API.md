@@ -1,7 +1,7 @@
 **добавление пользователя**
-(POST)   account?id=<текущий пользователь>
+(POST)   account?user_id=<текущий пользователь>
  
-`response:`
+exempli gratia: 
 `{`
   `result:"ok"`
 `}`
@@ -9,22 +9,22 @@
 ----------------------------------------
  
 **поиск пользователя**
-(GET)    search?id=<текущий пользователь>&count=<количество>
+(GET)    search?user_id=<текущий пользователь>&count=<количество>
  
-`response:`
+exempli gratia: 
 `{`
-  `ids:[id,id,id]`
+  `users:[id,id,id]`
 `}`
  
 ----------------------------------------
  
 **нажатие кнопки**
-(POST)   submit?id=<текущий пользователь>&type=<int>
+(POST)   submit?user_id=<текущий пользователь>&relationship_type=<int>
  
                             type: 1 - love
                                   2 - hate
                                  
-response:
+exempli gratia: 
 {
   result:"ok"
 }
@@ -32,21 +32,21 @@ response:
 -----------------------------------------
  
 **получить симпатии**
-(GET)     empathies?id=<текущий пользователь>&type=<int>
+(GET)     sympathy?user_id=<текущий пользователь>&is_viewed=<boolean>
 type:
 1 - is_show
 2 - is_now_show
  
-`response:`
+exempli gratia: 
 `{`
- `ids:[id,id,id]`
+ `users:[id,id,id]`
 `}`
    
 -----------------------------------------
 **изменение статуса**
-(PUT)     empathies?id=<текущий пользователь>&type=<int>
+(PUT)     sympathy?user_id=<текущий пользователь>&is_viewed=<boolean>
  
-`response:`
+exempli gratia: 
 `{`
    `result:"ok"`
 `}`
